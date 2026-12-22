@@ -1,326 +1,176 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-BO">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Stylos Smith Study | Salón de Belleza #1 en Trinidad Beni Bolivia</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Belleza a domicilio en Trinidad, Beni | Stylos Smith Studio</title>
+<meta name="description" content="Stylos Smith Studio atiende a domicilio en Trinidad, Beni: balayage, rayitos, uñas acrílicas, pestañas y maquillaje. Lunes a viernes de 09:00 a 19:00. Reserva por WhatsApp.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#8e0016">
+<link rel="canonical" href="https://jwilsoncruz.github.io/StylosSmithStudy/">
 <link rel="icon" href="stylos-smith-study-logo.png">
 
-<meta property="og:image" content="stylos-smith-study-logo.png">
-
-<meta name="description" content="Reserva en Stylos Smith Study, salón de belleza líder en Trinidad Beni Bolivia. Expertos en balayage, rayitos, uñas, pestañas y maquillaje profesional. Agenda fácil por WhatsApp.">
-<meta name="robots" content="index, follow">
-
-<!-- SEO GEO -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_BO">
+<meta property="og:title" content="Stylos Smith Studio: belleza a domicilio en Trinidad">
+<meta property="og:description" content="Balayage, rayitos, uñas, pestañas y maquillaje en tu casa. Reserva por WhatsApp.">
+<meta property="og:url" content="https://jwilsoncruz.github.io/StylosSmithStudy/">
+<meta property="og:image" content="https://jwilsoncruz.github.io/StylosSmithStudy/stylos-smith-study-logo.png">
 <meta name="geo.region" content="BO-B">
-<meta name="geo.placename" content="Trinidad, Beni Bolivia">
+<meta name="geo.placename" content="Trinidad, Beni, Bolivia">
 
-<!-- SCHEMA PRO -->
 <script type="application/ld+json">
-{
-"@context": "https://schema.org",
-"@type": "BeautySalon",
-"name": "Stylos Smith Study",
-"address": {
-"@type": "PostalAddress",
-"addressLocality": "Trinidad",
-"addressRegion": "Beni",
-"addressCountry": "BO"
-},
-"telephone": "+59172685867",
-"openingHours": "Mo-Fr 09:00-19:00",
-"priceRange": "$$"
-}
+{"@context":"https://schema.org","@graph":[
+{"@type":"BeautySalon","@id":"https://jwilsoncruz.github.io/StylosSmithStudy/#negocio",
+"name":"Stylos Smith Studio",
+"alternateName":"Stylos Smith Study",
+"description":"Servicio de belleza a domicilio en Trinidad, Beni, Bolivia.",
+"url":"https://jwilsoncruz.github.io/StylosSmithStudy/",
+"image":"https://jwilsoncruz.github.io/StylosSmithStudy/stylos-smith-study-logo.png",
+"telephone":"+59172685867",
+"address":{"@type":"PostalAddress","addressLocality":"Trinidad","addressRegion":"Beni","addressCountry":"BO"},
+"areaServed":{"@type":"City","name":"Trinidad"},
+"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"19:00"},
+"makesOffer":[
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Balayage y rayitos a domicilio"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Uñas acrílicas a domicilio"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Pestañas a domicilio"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Maquillaje a domicilio"}}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿Stylos Smith Studio atiende a domicilio en Trinidad?","acceptedAnswer":{"@type":"Answer","text":"Sí. Atendemos a domicilio en Trinidad, Beni. No tenemos salón físico: vamos donde tú estés."}},
+{"@type":"Question","name":"¿Qué servicios de belleza ofrecen?","acceptedAnswer":{"@type":"Answer","text":"Balayage, rayitos, uñas acrílicas, pestañas y maquillaje."}},
+{"@type":"Question","name":"¿En qué días y horarios atienden?","acceptedAnswer":{"@type":"Answer","text":"De lunes a viernes, de 09:00 a 19:00. Sábados y domingos no atendemos."}},
+{"@type":"Question","name":"¿Cómo reservo una cita?","acceptedAnswer":{"@type":"Answer","text":"Elige servicio, fecha, hora y dirección en esta página y envía el mensaje por WhatsApp al +591 72685867. La cita queda confirmada cuando te respondemos."}},
+{"@type":"Question","name":"¿Cuánto cuesta cada servicio?","acceptedAnswer":{"@type":"Answer","text":"Consulta el precio por WhatsApp antes de confirmar tu cita."}}]}
+]}
 </script>
 
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 <style>
-body{
-margin:0;
-font-family:'Poppins',sans-serif;
-background:linear-gradient(135deg,#2b0000,#8b0000,#ff1a1a);
-color:white;
-text-align:center;
-}
-
-/* ANIMACIONES PRO */
-.fade{
-opacity:0;
-transform:translateY(50px);
-transition:1s;
-}
-.show{
-opacity:1;
-transform:translateY(0);
-}
-
-/* HERO */
-header{
-padding:70px 20px;
-background:radial-gradient(circle,#ff4d4d,#4d0000);
-}
-
-h1{
-font-size:28px;
-}
-
-.section{
-padding:50px 15px;
-}
-
-/* SERVICIOS */
-.services{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
-max-width:1100px;
-margin:auto;
-}
-
-.card{
-background:#6b0000;
-border-radius:20px;
-overflow:hidden;
-transition:.3s;
-cursor:pointer;
-}
-
-.card:hover{
-transform:scale(1.07);
-box-shadow:0 0 20px #ff4d4d;
-}
-
-.card img{
-width:100%;
-height:200px;
-object-fit:cover;
-}
-
-/* GALERIA */
-.gallery{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
-gap:10px;
-}
-
-.gallery img{
-width:100%;
-border-radius:10px;
-}
-
-/* RESERVA PRO */
-.reserva{
-background:#140000;
-padding:30px;
-margin:20px;
-border-radius:20px;
-box-shadow:0 0 15px rgba(0,0,0,0.5);
-}
-
-select,input{
-width:90%;
-padding:12px;
-margin:10px;
-border-radius:10px;
-border:none;
-}
-
-.btn{
-background:#25D366;
-padding:15px 25px;
-border-radius:30px;
-color:white;
-text-decoration:none;
-display:inline-block;
-margin-top:15px;
-font-weight:bold;
-}
-
-/* FLOAT PRO */
-.float{
-position:fixed;
-bottom:20px;
-right:20px;
-background:#25D366;
-padding:18px;
-border-radius:50%;
-font-size:22px;
-box-shadow:0 0 15px rgba(0,0,0,0.5);
-animation:pulse 2s infinite;
-}
-
-@keyframes pulse{
-0%{transform:scale(1);}
-50%{transform:scale(1.1);}
-100%{transform:scale(1);}
-}
-
-footer{
-background:#2b0000;
-padding:20px;
-}
-header img{
-animation: brillo 3s infinite alternate;
-}
-
-@keyframes brillo{
-0%{filter:drop-shadow(0 0 5px gold);}
-100%{filter:drop-shadow(0 0 20px #ffcc00);}
-}
+:root{--vino:#4a0410;--rojo:#b3001b;--carmin:#8e0016;--blanco:#fff5f5;--oro:#ffc94d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Poppins,sans-serif;line-height:1.6;background:var(--vino);color:var(--blanco)}
+h1,h2{font-family:'Playfair Display',serif;line-height:1.2}
+h1{font-size:clamp(2rem,8vw,3.4rem);margin:.4em 0}
+header{text-align:center;padding:40px 20px;background:var(--rojo)}
+header img{width:min(100%,380px)}
+section{max-width:960px;margin:auto;padding:44px 20px}
+.btn{display:inline-block;background:#0b6b35;color:#fff;border:0;border-radius:30px;padding:14px 26px;font:600 1rem Poppins,sans-serif;text-decoration:none;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.card{background:var(--carmin);color:inherit;border:0;border-radius:16px;padding:0 0 14px;overflow:hidden;font:inherit;cursor:pointer}
+.card img{width:100%;height:190px;object-fit:cover}
+.card strong{display:block;font-size:1.1rem}
+.fotos img{width:100%;height:220px;object-fit:cover;border-radius:12px}
+.claro{background:var(--blanco);color:var(--vino);border-radius:20px}
+label{display:block;font-weight:600;margin-top:12px}
+input,select{width:100%;padding:12px;border:2px solid var(--rojo);border-radius:10px;font:inherit}
+#msg{color:var(--rojo);font-weight:600}
+details{border-bottom:1px solid #ffffff55;padding:12px 0}
+summary{font-weight:600;cursor:pointer}
+footer{text-align:center;padding:30px 20px 90px;font-size:.9rem}
+footer a{color:var(--oro)}
+.float{position:fixed;right:16px;bottom:16px}
+:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
 </style>
 </head>
-
 <body>
 
-<header class="fade">
-
-<img src="stylos-smith-study-logo.png" 
-alt="Stylos Smith Study salón de belleza en Trinidad Beni Bolivia balayage y rayitos"
-style="width:100%; max-width:500px; margin-bottom:20px;">
-
-<h1>Salón de Belleza en Trinidad Beni Bolivia</h1>
-
-<p>Especialistas en Balayage, Rayitos, Uñas y Pestañas</p>
-
+<header>
+  <img src="stylos-smith-study-logo.png" alt="Logo de Stylos Smith Studio">
+  <h1>Belleza a domicilio en Trinidad, Beni</h1>
+  <p>Stylos Smith Studio llega a tu casa con balayage, rayitos, uñas acrílicas, pestañas y maquillaje. Lunes a viernes, de 09:00 a 19:00.</p>
+  <a class="btn" href="#reserva">Reservar mi cita</a>
 </header>
 
-<section class="section fade">
-<h2>Stylos Smith Study</h2>
-<p>
-Especialistas en belleza moderna en Trinidad Beni. Transformamos tu imagen con técnicas profesionales en balayage, rayitos, uñas acrílicas, pestañas y maquillaje.
-</p>
+<main>
+<section>
+  <h2>Servicios a domicilio</h2>
+  <p>Toca un servicio para reservarlo.</p>
+  <div class="grid">
+    <button class="card" data-s="Balayage y rayitos"><img src="Rayitos.png" alt="Balayage y rayitos a domicilio en Trinidad" loading="lazy"><strong>Balayage y rayitos</strong></button>
+    <button class="card" data-s="Uñas acrílicas"><img src="Uñas.png" alt="Uñas acrílicas a domicilio en Trinidad" loading="lazy"><strong>Uñas acrílicas</strong></button>
+    <button class="card" data-s="Pestañas"><img src="Pestañass.png" alt="Pestañas a domicilio en Trinidad" loading="lazy"><strong>Pestañas</strong></button>
+    <button class="card" data-s="Maquillaje"><img src="maquillajes.png" alt="Maquillaje a domicilio en Trinidad" loading="lazy"><strong>Maquillaje</strong></button>
+  </div>
 </section>
 
-<section class="section fade">
-<h2>✨ Servicios</h2>
-
-<div class="services">
-
-<div class="card" onclick="seleccionar('Balayage')">
-<img src="Rayitos.png">
-<h3>Balayage</h3>
-</div>
-
-<div class="card" onclick="seleccionar('Uñas')">
-<img src="Uñas.png">
-<h3>Uñas</h3>
-</div>
-
-<div class="card" onclick="seleccionar('Pestañas')">
-<img src="Pestañass.png">
-<h3>Pestañas</h3>
-</div>
-
-<div class="card" onclick="seleccionar('Maquillaje')">
-<img src="maquillajes.png">
-<h3>Maquillaje</h3>
-</div>
-
-</div>
+<section>
+  <h2>Resultados reales</h2>
+  <div class="grid fotos">
+    <img src="cli001.jpg" alt="Trabajo de Stylos Smith Studio, foto 1" loading="lazy">
+    <img src="cli002.jpg" alt="Trabajo de Stylos Smith Studio, foto 2" loading="lazy">
+    <img src="cli003.jpg" alt="Trabajo de Stylos Smith Studio, foto 3" loading="lazy">
+    <img src="cli004.jpg" alt="Trabajo de Stylos Smith Studio, foto 4" loading="lazy">
+  </div>
 </section>
 
-<section class="section fade">
-<h2>📸 Resultados reales</h2>
-
-<div class="gallery">
-<img src="cli001.jpg">
-<img src="cli002.jpg">
-<img src="cli003.jpg">
-<img src="cli004.jpg">
-</div>
+<section class="claro" id="reserva">
+  <h2>Agenda tu cita</h2>
+  <p><b>Guía rápida:</b> 1. Elige el servicio. 2. Completa tus datos. 3. Envía el mensaje por WhatsApp y espera la confirmación.</p>
+  <form id="f">
+    <label for="nombre">Tu nombre</label><input id="nombre" required>
+    <label for="servicio">Servicio</label>
+    <select id="servicio" required>
+      <option value="">Selecciona un servicio</option>
+      <option>Balayage y rayitos</option><option>Uñas acrílicas</option><option>Pestañas</option><option>Maquillaje</option>
+    </select>
+    <label for="direccion">Dirección o zona en Trinidad</label><input id="direccion" required>
+    <label for="fecha">Fecha</label><input type="date" id="fecha" required>
+    <label for="hora">Hora</label><input type="time" id="hora" required>
+    <p id="msg" role="alert"></p>
+    <button class="btn">Reservar por WhatsApp</button>
+  </form>
 </section>
 
-<section class="reserva fade">
-<h2>📅 Agenda tu cita</h2>
-
-<select id="servicio">
-<option value="">Selecciona servicio</option>
-<option>Balayage</option>
-<option>Uñas</option>
-<option>Pestañas</option>
-<option>Maquillaje</option>
-</select>
-
-<input type="date" id="fecha">
-<input type="time" id="hora">
-
-<p id="msg"></p>
-
-<a class="btn" onclick="reservar()">Reservar por WhatsApp</a>
+<section>
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Stylos Smith Studio atiende a domicilio en Trinidad?</summary><p>Sí. Atendemos a domicilio en Trinidad, Beni. No tenemos salón físico: vamos donde tú estés.</p></details>
+  <details><summary>¿Qué servicios de belleza ofrecen?</summary><p>Balayage, rayitos, uñas acrílicas, pestañas y maquillaje.</p></details>
+  <details><summary>¿En qué días y horarios atienden?</summary><p>De lunes a viernes, de 09:00 a 19:00. Sábados y domingos no atendemos.</p></details>
+  <details><summary>¿Cómo reservo una cita?</summary><p>Elige servicio, fecha, hora y dirección en esta página y envía el mensaje por WhatsApp al +591 72685867. La cita queda confirmada cuando te respondemos.</p></details>
+  <details><summary>¿Cuánto cuesta cada servicio?</summary><p>Consulta el precio por WhatsApp antes de confirmar tu cita.</p></details>
 </section>
+</main>
 
 <footer>
-© 2026 Stylos Smith Study | Trinidad Beni Bolivia
+  © 2026 Stylos Smith Studio, Trinidad, Beni, Bolivia<br>
+  WhatsApp: <a href="https://wa.me/59172685867">+591 72685867</a><br>
+  Versión 2.1 (diciembre 2026)
 </footer>
-
-<a class="float" href="https://wa.me/59172685867">💬</a>
+<a class="btn float" href="https://wa.me/59172685867">WhatsApp</a>
 
 <script>
+const $ = id => document.getElementById(id);
+const hoy = new Date();
+$("fecha").min = new Date(hoy - hoy.getTimezoneOffset()*60000).toISOString().slice(0,10);
 
-/* ANIMACIONES */
-const faders = document.querySelectorAll('.fade');
-
-function mostrar(){
-faders.forEach(el=>{
-if(el.getBoundingClientRect().top < window.innerHeight - 50){
-el.classList.add('show');
-}
+document.querySelectorAll(".card").forEach(c => c.onclick = () => {
+  $("servicio").value = c.dataset.s;
+  $("reserva").scrollIntoView();
 });
-}
-window.addEventListener('scroll', mostrar);
-window.addEventListener('load', mostrar);
 
-/* AUTO SELECCIÓN */
-function seleccionar(s){
-document.getElementById("servicio").value = s;
-window.scrollTo({top:1000,behavior:'smooth'});
-}
+$("f").onsubmit = e => {
+  e.preventDefault();
+  const fecha = $("fecha").value, hora = $("hora").value;
+  const cita = new Date(fecha + "T" + hora); // hora local, evita que cambie el día
+  const dia = cita.getDay();
+  let error = "";
+  if (cita < new Date()) error = "Elige una fecha y hora futuras.";
+  else if (dia === 0 || dia === 6) error = "No atendemos sábados ni domingos. Elige de lunes a viernes.";
+  else if (hora < "09:00" || hora >= "19:00") error = "Elige una hora entre las 09:00 y las 19:00.";
+  $("msg").textContent = error;
+  if (error) return;
 
-/* VALIDACIÓN PRO */
-function reservar(){
-
-let serv = document.getElementById("servicio").value;
-let fecha = document.getElementById("fecha").value;
-let hora = document.getElementById("hora").value;
-let msg = document.getElementById("msg");
-
-if(!serv || !fecha || !hora){
-msg.innerHTML="⚠️ Completa todos los campos";
-return;
-}
-
-let dia = new Date(fecha).getDay();
-
-/* 0 domingo, 6 sábado */
-if(dia==0 || dia==6){
-msg.innerHTML="❌ No atendemos sábados ni domingos";
-return;
-}
-
-/* HORARIO */
-let h = hora.split(":")[0];
-
-if(h < 9 || h >= 19){
-msg.innerHTML="⏰ Horario: 09:00 a 19:00";
-return;
-}
-
-/* MENSAJE PRO VENTA */
-let texto = `Hola Stylos Smith Study, quiero agendar cita:
-
-✨ Servicio: ${serv}
-📅 Fecha: ${fecha}
-⏰ Hora: ${hora}
-
-Quedo atento a confirmación. Gracias.`;
-
-/* ENVÍO */
-window.open("https://wa.me/59172685867?text="+encodeURIComponent(texto));
-
-}
-
+  const texto = `Hola Stylos Smith Studio, quiero una cita a domicilio:
+Nombre: ${$("nombre").value}
+Servicio: ${$("servicio").value}
+Dirección: ${$("direccion").value}
+Fecha: ${fecha.split("-").reverse().join("/")}
+Hora: ${hora}
+¿Me confirman disponibilidad y precio?`;
+  location.href = "https://wa.me/59172685867?text=" + encodeURIComponent(texto);
+};
 </script>
-
 </body>
 </html>
